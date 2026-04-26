@@ -1,0 +1,410 @@
+/*https://materialui.co/colors/*/
+
+#card2 {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#card2::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #7B1FA2;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#card2 .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #7B1FA2;
+}
+#card2 .media-icons button:hover {
+    color: white;
+    background: #7B1FA2;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#card3 {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#card3::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #D32F2F;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#card3 .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #D32F2F;
+}
+#card3 .media-icons button:hover {
+    color: white;
+    background: #D32F2F;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#card4 {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#card4::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #C2185B;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#card4 .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #C2185B;
+}
+#card4 .media-icons button:hover {
+    color: white;
+    background: #C2185B;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#csr {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#csr::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #303F9F;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#csr .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #303F9F;
+}
+#csr .media-icons button:hover {
+    color: white;
+    background: #303F9F;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#card8 {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#card8::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #455A64;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#card8 .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #455A64;
+}
+#card8 .media-icons button:hover {
+    color: white;
+    background: #455A64;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#card9 {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#card9::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #00796B;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#card9 .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #00796B;
+}
+#card9 .media-icons button:hover {
+    color: white;
+    background: #00796B;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#team-1-s {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+
+#team-1-s::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #1565C0;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#team-1-s .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #1565C0;
+}
+#team-1-s .media-icons button:hover {
+    color: white;
+    background: #1565C0;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#team-1 {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#team-1::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #1E88E5;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#team-1 .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #1E88E5;
+}
+#team-1 .media-icons button:hover {
+    color: white;
+    background: #1E88E5;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#team-2-s {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#team-2-s::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #D32F2F;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#team-2-s .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #D32F2F;
+}
+#team-2-s .media-icons button:hover {
+    color: white;
+    background: #D32F2F;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#team-2 {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#team-2::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #F44336;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#team-2 .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #F44336;
+}
+#team-2 .media-icons button:hover {
+    color: white;
+    background: #F44336;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#team-3 {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#team-3::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #43A047;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#team-3 .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #43A047;
+}
+#team-3 .media-icons button:hover {
+    color: white;
+    background: #43A047;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#tac {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#tac::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #F57C00;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#tac .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #F57C00;
+}
+#tac .media-icons button:hover {
+    color: white;
+    background: #F57C00;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#tac-s .image {
+    height: 140px;
+    width: 140px;
+    border-radius: 50%;
+    padding: 3px;
+    background: #212121;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+#tac-s .image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #212121;
+    transition: all 0.1s ease;
+}
+#tac-s {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#tac-s::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #212121;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#tac-s .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #212121;
+}
+#tac-s .media-icons button:hover {
+    color: #212121;
+    background: white;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
+
+#collector {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    width: 360px;
+}
+#collector::before {
+    content: "";
+    position: absolute;
+    height: 25%;
+    width: 100%;
+    background: #5D4037;
+    border-radius: 20px 20px 0 0;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#collector .rating i {
+    font-size: 18px;
+    margin: 0 2px;
+    color: #5D4037;
+}
+#collector .media-icons button:hover {
+    color: white;
+    background: #5D4037;
+    box-shadow: 0 4px 8px 1px rgba(0,0,0,0.2);
+}
